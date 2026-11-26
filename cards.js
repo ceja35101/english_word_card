@@ -154,12 +154,9 @@ window.WORD_CARDS = [
     "word": "melon",
     "category": "果物・野菜",
     "answer": "assets/cards/13-word.jpg",
-    "picture": "assets/pictograms/36153.png",
+    "picture": "assets/illustrations/13-melon-v2.png",
     "source": {
-      "provider": "ARASAAC",
-      "id": 36153,
-      "url": "https://arasaac.org/pictograms/en/36153",
-      "keyword": "melon"
+      "provider": "Generated illustration"
     },
     "example": "This is a melon."
   },
@@ -281,12 +278,9 @@ window.WORD_CARDS = [
     "id": 23,
     "word": "sweet potato",
     "category": "果物・野菜",
-    "picture": "assets/pictograms/36354.png",
+    "picture": "assets/illustrations/23-sweet-potato-v2.png",
     "source": {
-      "provider": "ARASAAC",
-      "id": 36354,
-      "url": "https://arasaac.org/pictograms/en/36354",
-      "keyword": "sweet potato"
+      "provider": "Generated illustration"
     },
     "example": "This is a sweet potato."
   },
@@ -320,12 +314,9 @@ window.WORD_CARDS = [
     "id": 26,
     "word": "celery",
     "category": "果物・野菜",
-    "picture": "assets/pictograms/8492.png",
+    "picture": "assets/illustrations/26-celery-v2.png",
     "source": {
-      "provider": "ARASAAC",
-      "id": 8492,
-      "url": "https://arasaac.org/pictograms/en/8492",
-      "keyword": "celery"
+      "provider": "Generated illustration"
     },
     "example": "I like celery."
   },

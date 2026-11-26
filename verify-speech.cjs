@@ -38,6 +38,7 @@ for(const card of cards)assert.ok(typeof card.example==='string'&&card.example.l
   await page.click('#stop-speech');assert.equal(await page.locator('#speech-status').textContent(),'');
   const before=await page.evaluate(()=>cancels);
   await page.click('#next');assert.ok(await page.evaluate(()=>cancels)>before);
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'answer-input');
   assert.equal(await page.locator('#example-sentence').isVisible(),false);
   assert.deepEqual(errors,[]);
   const unsupported=await browser.newPage();

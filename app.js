@@ -120,7 +120,7 @@
  $('speak-example').onclick=()=>{if(shown)speech.speak(order[index].example,Number($('speech-rate').value));};
  $('stop-speech').onclick=()=>speech.stop();
  window.addEventListener('pagehide',()=>speech.stop());
- $('previous').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+ $('previous').onclick=()=>move(-1);$('next').onclick=()=>{move(1);$('answer-input').focus();};
  $('select').onchange=()=>{index=order.findIndex(c=>c.id===Number($('select').value));render()};
  $('category').onchange=()=>{rebuild();render()};
  $('start-review').onclick=()=>{$('category').value='all';rebuild();render()};
